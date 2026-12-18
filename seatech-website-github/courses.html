@@ -1,0 +1,491 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Training Courses - SEATECH Maritime Training</title>
+    <meta name="description" content="Browse our STCW-compliant maritime training courses. Find the right program for your career at sea.">
+    <link rel="canonical" href="https://seatechlegazpi.com/courses.html">
+    <link rel="icon" type="image/webp" href="./assets/logo.webp">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#003366">
+    <link rel="apple-touch-icon" href="./assets/icon-192.png">
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/app.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/app.css">
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white" x-data="{ mobileNavOpen: false, selectedCategory: 'all', searchQuery: '' }">
+    <div class="min-h-screen flex flex-col">
+
+        <header class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16 lg:h-20">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="./assets/logo.webp" alt="SEATECH Legazpi" class="h-10 w-auto">
+                        <div class="hidden sm:block">
+                            <span class="text-[#003366] font-bold text-lg leading-tight block">SEATECH Legazpi</span>
+                            <span class="text-[#0077B6] text-xs leading-tight block">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol</span>
+                        </div>
+                    </a>
+                    <nav class="hidden lg:flex items-center space-x-8">
+                        <a href="index.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Home</a>
+                        <a href="about.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">About</a>
+                        <a href="courses.html" class="text-sm font-medium border-b-2 py-1 transition border-[#003366] text-[#003366]">Courses</a>
+                        <a href="calendar.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Calendar</a>
+                        <a href="facilities.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Facilities</a>
+                        <a href="news.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">News</a>
+                        <a href="contact.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Contact</a>
+                    </nav>
+                    <div class="flex items-center space-x-3">
+                        <button type="button" @click="mobileNavOpen = !mobileNavOpen" :aria-expanded="mobileNavOpen.toString()" aria-controls="public-mobile-nav" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">
+                            <svg x-show="!mobileNavOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                            <svg x-show="mobileNavOpen" x-cloak class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                        </button>
+                        <a href="contact.html" class="bg-[#003366] text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#002244] transition">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div x-show="mobileNavOpen" x-cloak x-transition.opacity @click="mobileNavOpen = false" class="lg:hidden fixed inset-0 bg-black/50 z-40" aria-hidden="true" style="display: none;"></div>
+            <div id="public-mobile-nav" x-show="mobileNavOpen" x-cloak x-transition:enter="transition ease-out duration-200" x-transition:enter-start="-translate-x-full" x-transition:enter-end="translate-x-0" x-transition:leave="transition ease-in duration-150" x-transition:leave-start="translate-x-0" x-transition:leave-end="-translate-x-full" class="lg:hidden fixed inset-y-0 left-0 z-50 w-72 max-w-[85vw] bg-white shadow-xl overflow-y-auto" role="dialog" aria-label="Mobile navigation">
+                <div class="flex items-center justify-between px-5 py-4 border-b border-gray-200">
+                    <span class="text-[#003366] font-bold text-lg">Menu</span>
+                    <button type="button" @click="mobileNavOpen = false" class="w-9 h-9 inline-flex items-center justify-center rounded-lg text-gray-500 hover:bg-gray-100 hover:text-[#003366] transition" aria-label="Close menu">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
+                <nav class="flex flex-col px-3 py-4 space-y-1">
+                    <a href="index.html" @click="mobileNavOpen = false" class="px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">Home</a>
+                    <a href="about.html" @click="mobileNavOpen = false" class="px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">About</a>
+                    <a href="courses.html" @click="mobileNavOpen = false" class="px-4 py-3 rounded-lg text-base font-medium bg-blue-50 text-[#003366] transition">Courses</a>
+                    <a href="calendar.html" @click="mobileNavOpen = false" class="px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">Calendar</a>
+                    <a href="facilities.html" @click="mobileNavOpen = false" class="px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">Facilities</a>
+                    <a href="news.html" @click="mobileNavOpen = false" class="px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">News</a>
+                    <a href="contact.html" @click="mobileNavOpen = false" class="px-4 py-3 rounded-lg text-base font-medium text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">Contact</a>
+                    <div class="pt-4 mt-2 border-t border-gray-200">
+                        <a href="verify-certificate.html" @click="mobileNavOpen = false" class="block w-full text-center px-4 py-3 rounded-lg text-base font-medium text-gray-700 border border-gray-300 hover:bg-gray-50 transition">Verify Certificate</a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main class="flex-1">
+            <section class="bg-gradient-to-r from-[#003366] to-[#0077B6] py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h1 class="text-4xl lg:text-5xl font-extrabold text-white mb-4">Training Programs</h1>
+                    <p class="text-blue-200 text-lg max-w-3xl mx-auto">STCW-compliant maritime training courses designed to advance your career at sea</p>
+                </div>
+            </section>
+
+            <section class="py-16 lg:py-20 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col sm:flex-row gap-4 mb-10">
+                        <div class="relative flex-1">
+                            <svg class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                            <input type="text" x-model="searchQuery" placeholder="Search courses..." class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-[#0077B6] focus:border-[#0077B6] text-sm">
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <button @click="selectedCategory = 'all'" :class="selectedCategory === 'all' ? 'bg-[#003366] text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'" class="px-4 py-2 rounded-lg text-sm font-medium transition">All Courses</button>
+                            <button @click="selectedCategory = 'stcw'" :class="selectedCategory === 'stcw' ? 'bg-[#003366] text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'" class="px-4 py-2 rounded-lg text-sm font-medium transition">STCW</button>
+                            <button @click="selectedCategory = 'specialized'" :class="selectedCategory === 'specialized' ? 'bg-[#003366] text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'" class="px-4 py-2 rounded-lg text-sm font-medium transition">Specialized</button>
+                            <button @click="selectedCategory = 'refresher'" :class="selectedCategory === 'refresher' ? 'bg-[#003366] text-white' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'" class="px-4 py-2 rounded-lg text-sm font-medium transition">Refresher</button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="stcw" data-course="bt">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#003366] to-[#0077B6] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">BT</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Basic Training</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-[#D4A017]/90 text-white text-xs font-semibold px-3 py-1 rounded-full">STCW</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>10 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 8,500.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Personal survival techniques, fire prevention and fire fighting, elementary first aid, and personal safety and social responsibilities.</p>
+                                <a href="course-detail.html?course=bt" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="stcw" data-course="aff">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#0077B6] to-[#003366] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">AFF</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Advanced Fire Fighting</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-[#D4A017]/90 text-white text-xs font-semibold px-3 py-1 rounded-full">STCW</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>5 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 12,000.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Command and control during fire emergencies aboard ships with practical firefighting exercises.</p>
+                                <a href="course-detail.html?course=aff" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="stcw" data-course="mefa">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#003366] to-[#0077B6] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">MEFA</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Medical First Aid</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-[#D4A017]/90 text-white text-xs font-semibold px-3 py-1 rounded-full">STCW</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>4 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 6,500.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">CPR, wound management, and emergency response techniques for medical situations aboard ships.</p>
+                                <a href="course-detail.html?course=mefa" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="stcw" data-course="scrb">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#0077B6] to-[#003366] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">SCRB</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Survival Craft & Rescue Boats</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-[#D4A017]/90 text-white text-xs font-semibold px-3 py-1 rounded-full">STCW</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>5 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 15,000.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Operation and handling of survival craft and rescue boats during maritime emergencies.</p>
+                                <a href="course-detail.html?course=scrb" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="stcw" data-course="ccm">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#003366] to-[#0077B6] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">CCM</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Crowd & Crisis Management</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-[#D4A017]/90 text-white text-xs font-semibold px-3 py-1 rounded-full">STCW</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>3 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 5,000.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Managing crowds and handling crisis situations aboard passenger ships for crew on ro-ro and passenger vessels.</p>
+                                <a href="course-detail.html?course=ccm" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="stcw" data-course="rfnw">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#0077B6] to-[#003366] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">RFNW</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Ratings Forming Navigational Watch</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-[#D4A017]/90 text-white text-xs font-semibold px-3 py-1 rounded-full">STCW</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>14 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 18,000.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Steering, lookout keeping, and assisting the officer on navigational watch duties.</p>
+                                <a href="course-detail.html?course=rfnw" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="specialized" data-course="mersar">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#003366] to-[#0077B6] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">MERSAR</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Merchant Ship Search & Rescue</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-blue-500/90 text-white text-xs font-semibold px-3 py-1 rounded-full">Specialized</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>5 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 10,000.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Search and rescue coordination and execution for merchant vessel officers as required by IAMSAR Manual.</p>
+                                <a href="course-detail.html?course=mersar" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="specialized" data-course="ssbt">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#0077B6] to-[#003366] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">SSBT</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Ship Security & Behavioral Training</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-blue-500/90 text-white text-xs font-semibold px-3 py-1 rounded-full">Specialized</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>3 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 7,000.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">ISPS Code implementation, security assessment, and behavioral awareness for ship security officers and crew.</p>
+                                <a href="course-detail.html?course=ssbt" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="refresher" data-course="bt-ref">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#003366] to-[#0077B6] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">BT-R</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Basic Training Refresher</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-green-500/90 text-white text-xs font-semibold px-3 py-1 rounded-full">Refresher</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>3 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 4,500.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Refresher course for seafarers needing to renew their Basic Training certification every 5 years.</p>
+                                <a href="course-detail.html?course=bt-ref" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="course-card bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition group" data-category="refresher" data-course="aff-ref">
+                            <div class="h-48 relative overflow-hidden">
+                                <div class="w-full h-full bg-gradient-to-br from-[#0077B6] to-[#003366] flex items-center justify-center">
+                                    <div class="relative text-center px-4">
+                                        <span class="text-[#D4A017] font-bold text-sm uppercase tracking-widest block mb-1">AFF-R</span>
+                                        <h3 class="text-white font-bold text-xl leading-tight">Adv. Fire Fighting Refresher</h3>
+                                    </div>
+                                </div>
+                                <span class="absolute top-3 right-3 bg-green-500/90 text-white text-xs font-semibold px-3 py-1 rounded-full">Refresher</span>
+                            </div>
+                            <div class="p-6">
+                                <div class="flex items-center justify-between mb-4 text-sm">
+                                    <div class="flex items-center gap-1.5 text-gray-500">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>3 Days</span>
+                                    </div>
+                                    <div class="flex items-center gap-1.5 text-[#D4A017] font-bold">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        <span>PHP 7,000.00</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-5 line-clamp-2">Refresher for Advanced Fire Fighting certification renewal covering updated techniques and practical drills.</p>
+                                <a href="course-detail.html?course=aff-ref" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-semibold text-sm transition group">
+                                    View Details
+                                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-[#003366] text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="./assets/logo.webp" alt="SEATECH Legazpi" class="h-12 w-12 rounded-full object-cover bg-white p-1">
+                            <div>
+                                <span class="text-white font-bold text-lg leading-tight block">SEATECH Legazpi</span>
+                                <span class="text-blue-200 text-xs leading-tight block">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol</span>
+                            </div>
+                        </div>
+                        <p class="text-blue-200 text-sm leading-relaxed">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-lg mb-4 text-[#D4A017]">Quick Links</h3>
+                        <ul class="space-y-2 text-sm text-blue-200">
+                            <li><a href="courses.html" class="hover:text-white transition">Training Programs</a></li>
+                            <li><a href="calendar.html" class="hover:text-white transition">Schedule</a></li>
+                            <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                            <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                            <li><a href="verify-certificate.html" class="hover:text-white transition">Verify Certificate</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-lg mb-4 text-[#D4A017]">Contact Info</h3>
+                        <ul class="space-y-2 text-sm text-blue-200">
+                            <li>Legazpi City, Albay, Philippines</li>
+                            <li><a href="tel:+639123456789" class="hover:text-white transition">+63 912 345 6789</a></li>
+                            <li><a href="mailto:info@seatechmaritime.com" class="hover:text-white transition">info@seatechmaritime.com</a></li>
+                            <li class="pt-2">
+                                <span class="text-white font-medium">Office Hours:</span><br>
+                                Mon - Fri: 8:00 AM - 5:00 PM<br>
+                                Saturday: 8:00 AM - 12:00 PM<br>
+                                Sunday: Closed
+                            </li>
+                        </ul>
+                        <div class="flex items-center gap-3 mt-4">
+                            <a href="#" target="_blank" rel="noopener" class="text-blue-200 hover:text-white transition">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="#" target="_blank" rel="noopener" class="text-blue-200 hover:text-white transition">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-t border-blue-800 mt-8 pt-8 text-center text-sm text-blue-300">
+                    &copy; 2026 SEATECH Maritime Training & Assessment Center. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('alpine:init', () => {
+            Alpine.data('courseFilter', () => ({
+                selectedCategory: 'all',
+                searchQuery: '',
+                filterCourses() {
+                    document.querySelectorAll('.course-card').forEach(card => {
+                        const cat = card.dataset.category;
+                        const course = card.dataset.course;
+                        const text = card.textContent.toLowerCase();
+                        const q = this.searchQuery.toLowerCase();
+                        const catMatch = this.selectedCategory === 'all' || cat === this.selectedCategory;
+                        const searchMatch = !q || text.includes(q);
+                        card.style.display = catMatch && searchMatch ? '' : 'none';
+                    });
+                }
+            }));
+            // Bind filter to existing x-data
+            const filterEl = document.querySelector('[x-data*="selectedCategory"]');
+            if (filterEl) {
+                const orig = filterEl._x_dataStack?.[0];
+                if (orig) {
+                    orig.filterCourses = function() {
+                        document.querySelectorAll('.course-card').forEach(card => {
+                            const cat = card.dataset.category;
+                            const text = card.textContent.toLowerCase();
+                            const q = this.searchQuery.toLowerCase();
+                            const catMatch = this.selectedCategory === 'all' || cat === this.selectedCategory;
+                            const searchMatch = !q || text.includes(q);
+                            card.style.display = catMatch && searchMatch ? '' : 'none';
+                        });
+                    };
+                    orig.$watch('selectedCategory', () => orig.filterCourses());
+                    orig.$watch('searchQuery', () => orig.filterCourses());
+                }
+            }
+        });
+    </script>
+    <!-- GitHub Pages: register the offline service worker -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('./sw.js').catch(function () {});
+            });
+        }
+    </script>
+</body>
+</html>

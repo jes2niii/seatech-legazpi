@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>News Article - SEATECH Maritime Training</title>
+    <meta name="description" content="Read the latest news and updates from SEATECH Maritime Training & Assessment Center.">
+    <link rel="canonical" href="https://seatechmaritime.com/news">
+    <link rel="icon" type="image/webp" href="public/images/logo.webp">
+    <link rel="manifest" href="public/manifest.json">
+    <meta name="theme-color" content="#003366">
+    <link rel="apple-touch-icon" href="public/images/icon-192.png">
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800" rel="stylesheet">
+    <link rel="stylesheet" href="src/css/app.css">
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white" x-data="{ mobileNavOpen: false }">
+    <div class="min-h-screen flex flex-col">
+
+        <header class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16 lg:h-20">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="public/images/logo.webp" alt="SEATECH Legazpi" class="h-10 w-auto">
+                        <div class="hidden sm:block">
+                            <span class="text-[#003366] font-bold text-lg leading-tight block">SEATECH Legazpi</span>
+                            <span class="text-[#0077B6] text-xs leading-tight block">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol</span>
+                        </div>
+                    </a>
+                    <nav class="hidden lg:flex items-center space-x-8">
+                        <a href="index.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Home</a>
+                        <a href="about.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">About</a>
+                        <a href="courses.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Courses</a>
+                        <a href="calendar.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Calendar</a>
+                        <a href="facilities.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Facilities</a>
+                        <a href="news.html" class="text-sm font-medium border-b-2 py-1 transition border-[#003366] text-[#003366]">News</a>
+                        <a href="contact.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Contact</a>
+                    </nav>
+                    <div class="flex items-center space-x-3">
+                        <button type="button" @click="mobileNavOpen = !mobileNavOpen" :aria-expanded="mobileNavOpen.toString()" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">
+                            <svg x-show="!mobileNavOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                            <svg x-show="mobileNavOpen" x-cloak class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                        </button>
+                        <a href="contact.html" class="bg-[#003366] text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#002244] transition">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-1">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+                <a href="news.html" class="inline-flex items-center gap-2 text-[#0077B6] hover:text-[#003366] font-medium text-sm mb-6 transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                    Back to News
+                </a>
+
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="bg-[#D4A017]/10 text-[#D4A017] text-xs font-semibold px-3 py-1 rounded-full">Announcement</span>
+                    <span class="text-sm text-gray-500">June 15, 2026</span>
+                </div>
+
+                <h1 class="text-3xl lg:text-4xl font-extrabold text-[#003366] mb-6 leading-tight">SEATECH Achieves Full MARINA Re-Accreditation</h1>
+
+                <div class="aspect-[21/9] rounded-2xl overflow-hidden mb-8 bg-gradient-to-br from-[#0077B6] to-[#003366] flex items-center justify-center">
+                    <svg class="w-24 h-24 text-white/20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </div>
+
+                <div class="prose prose-lg max-w-none">
+                    <p class="text-gray-700 leading-relaxed mb-6">We are proud to announce that SEATECH Maritime Training & Assessment Center has successfully completed and passed the rigorous re-accreditation process conducted by the Maritime Industry Authority (MARINA). This achievement confirms our unwavering commitment to maintaining the highest standards of maritime training in the Philippines.</p>
+
+                    <h2 class="text-xl font-bold text-[#003366] mt-8 mb-4">A Rigorous Evaluation Process</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">The re-accreditation process involved a comprehensive evaluation of our facilities, training equipment, instructional materials, faculty qualifications, quality management systems, and student assessment procedures. MARINA inspectors conducted thorough inspections of all our training areas including lecture halls, simulation rooms, the fire fighting training ground, and the swimming pool facility.</p>
+                    <p class="text-gray-700 leading-relaxed mb-6">Each of our training programs was evaluated against the latest STCW Convention standards and MARINA circulars to ensure our curriculum meets international maritime training requirements.</p>
+
+                    <h2 class="text-xl font-bold text-[#003366] mt-8 mb-4">What This Means for Our Students</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">For our students and graduates, this re-accreditation means:</p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 mb-6">
+                        <li>Continued recognition of SEATECH certificates by MARINA and international maritime employers</li>
+                        <li>Assurance that our training programs meet the latest STCW Convention amendments</li>
+                        <li>Confidence that SEATECH maintains modern facilities and qualified instructors</li>
+                        <li>Eligibility for government training programs and scholarships</li>
+                    </ul>
+
+                    <h2 class="text-xl font-bold text-[#003366] mt-8 mb-4">Looking Ahead</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">With this re-accreditation valid for the next five years, SEATECH is well-positioned to continue serving the maritime community in Bicol and beyond. We are already planning facility upgrades and new course offerings to further enhance the training experience.</p>
+                    <p class="text-gray-700 leading-relaxed mb-6">"This re-accreditation is a testament to the hard work and dedication of our entire SEATECH team," said Capt. Pedro Santiago, Training Director. "We remain committed to providing world-class maritime education to every seafarer who walks through our doors."</p>
+
+                    <h2 class="text-xl font-bold text-[#003366] mt-8 mb-4">Get in Touch</h2>
+                    <p class="text-gray-700 leading-relaxed mb-6">For more information about our accredited training programs, please visit our <a href="courses.html" class="text-[#0077B6] hover:text-[#003366] font-medium">Courses page</a> or <a href="contact.html" class="text-[#0077B6] hover:text-[#003366] font-medium">contact us</a> directly.</p>
+                </div>
+
+                <div class="border-t border-gray-200 mt-10 pt-8">
+                    <h3 class="font-bold text-lg text-[#003366] mb-4">Related Articles</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <a href="news-detail.html?article=3" class="flex items-center gap-4 p-4 border border-gray-200 rounded-xl hover:border-[#0077B6] hover:shadow transition group">
+                            <div class="w-16 h-16 bg-gradient-to-br from-[#003366] to-[#0077B6] rounded-lg flex-shrink-0 flex items-center justify-center text-white font-bold text-lg">S</div>
+                            <div>
+                                <h4 class="font-medium text-gray-800 text-sm group-hover:text-[#003366] transition">Scholarship Program Launched for Aspiring Seafarers</h4>
+                                <span class="text-xs text-gray-500">May 20, 2026</span>
+                            </div>
+                        </a>
+                        <a href="news-detail.html?article=2" class="flex items-center gap-4 p-4 border border-gray-200 rounded-xl hover:border-[#0077B6] hover:shadow transition group">
+                            <div class="w-16 h-16 bg-gradient-to-br from-[#0077B6] to-[#003366] rounded-lg flex-shrink-0 flex items-center justify-center text-white font-bold text-lg">T</div>
+                            <div>
+                                <h4 class="font-medium text-gray-800 text-sm group-hover:text-[#003366] transition">New Advanced Simulation Equipment Arrives at SEATECH</h4>
+                                <span class="text-xs text-gray-500">Jun 01, 2026</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="bg-[#003366] text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="public/images/logo.webp" alt="SEATECH Legazpi" class="h-12 w-12 rounded-full object-cover bg-white p-1">
+                            <div>
+                                <span class="text-white font-bold text-lg leading-tight block">SEATECH Legazpi</span>
+                                <span class="text-blue-200 text-xs leading-tight block">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol</span>
+                            </div>
+                        </div>
+                        <p class="text-blue-200 text-sm leading-relaxed">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-lg mb-4 text-[#D4A017]">Quick Links</h3>
+                        <ul class="space-y-2 text-sm text-blue-200">
+                            <li><a href="courses.html" class="hover:text-white transition">Training Programs</a></li>
+                            <li><a href="calendar.html" class="hover:text-white transition">Schedule</a></li>
+                            <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                            <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                            <li><a href="verify-certificate.html" class="hover:text-white transition">Verify Certificate</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-lg mb-4 text-[#D4A017]">Contact Info</h3>
+                        <ul class="space-y-2 text-sm text-blue-200">
+                            <li>Legazpi City, Albay, Philippines</li>
+                            <li><a href="tel:+639123456789" class="hover:text-white transition">+63 912 345 6789</a></li>
+                            <li><a href="mailto:info@seatechmaritime.com" class="hover:text-white transition">info@seatechmaritime.com</a></li>
+                            <li class="pt-2">
+                                <span class="text-white font-medium">Office Hours:</span><br>
+                                Mon - Fri: 8:00 AM - 5:00 PM<br>
+                                Saturday: 8:00 AM - 12:00 PM<br>
+                                Sunday: Closed
+                            </li>
+                        </ul>
+                        <div class="flex items-center gap-3 mt-4">
+                            <a href="#" target="_blank" rel="noopener" class="text-blue-200 hover:text-white transition">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="#" target="_blank" rel="noopener" class="text-blue-200 hover:text-white transition">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-t border-blue-800 mt-8 pt-8 text-center text-sm text-blue-300">
+                    &copy; 2026 SEATECH Maritime Training & Assessment Center. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <script type="module" src="src/js/app.js"></script>
+</body>
+</html>

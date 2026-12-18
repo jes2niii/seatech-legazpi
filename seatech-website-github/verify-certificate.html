@@ -1,0 +1,242 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Verify Certificate - SEATECH Maritime Training</title>
+    <meta name="description" content="Verify the authenticity of SEATECH-issued training certificates online. Enter your certificate number to validate.">
+    <link rel="canonical" href="https://seatechlegazpi.com/verify-certificate.html">
+    <link rel="icon" type="image/webp" href="./assets/logo.webp">
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color" content="#003366">
+    <link rel="apple-touch-icon" href="./assets/icon-192.png">
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700,800" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/app.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/app.css">
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white" x-data="{ mobileNavOpen: false, certificateNumber: '', verified: false, error: false, certData: null }">
+    <div class="min-h-screen flex flex-col">
+
+        <header class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16 lg:h-20">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="./assets/logo.webp" alt="SEATECH Legazpi" class="h-10 w-auto">
+                        <div class="hidden sm:block">
+                            <span class="text-[#003366] font-bold text-lg leading-tight block">SEATECH Legazpi</span>
+                            <span class="text-[#0077B6] text-xs leading-tight block">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol</span>
+                        </div>
+                    </a>
+                    <nav class="hidden lg:flex items-center space-x-8">
+                        <a href="index.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Home</a>
+                        <a href="about.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">About</a>
+                        <a href="courses.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Courses</a>
+                        <a href="calendar.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Calendar</a>
+                        <a href="facilities.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Facilities</a>
+                        <a href="news.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">News</a>
+                        <a href="contact.html" class="text-sm font-medium border-b-2 py-1 transition border-transparent text-gray-700 hover:text-[#003366] hover:border-[#003366]">Contact</a>
+                    </nav>
+                    <div class="flex items-center space-x-3">
+                        <button type="button" @click="mobileNavOpen = !mobileNavOpen" :aria-expanded="mobileNavOpen.toString()" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-gray-700 hover:bg-gray-100 hover:text-[#003366] transition">
+                            <svg x-show="!mobileNavOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                            <svg x-show="mobileNavOpen" x-cloak class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                        </button>
+                        <a href="contact.html" class="bg-[#003366] text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#002244] transition">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="flex-1">
+            <section class="bg-gradient-to-r from-[#003366] to-[#0077B6] py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h1 class="text-4xl lg:text-5xl font-extrabold text-white mb-4">Verify Certificate</h1>
+                    <p class="text-blue-200 text-lg max-w-3xl mx-auto">Check the authenticity of SEATECH-issued training certificates</p>
+                </div>
+            </section>
+
+            <section class="py-16 lg:py-20 bg-white">
+                <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="bg-[#F5F7FA] rounded-2xl p-8 lg:p-10">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 bg-[#003366]/10 rounded-xl flex items-center justify-center">
+                                <svg class="w-6 h-6 text-[#003366]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            </div>
+                            <div>
+                                <h2 class="text-xl font-bold text-[#003366]">Enter Certificate Number</h2>
+                                <p class="text-gray-500 text-sm">Enter the certificate number printed on your SEATECH certificate</p>
+                            </div>
+                        </div>
+
+                        <form @submit.prevent="
+                            error = false;
+                            verified = false;
+                            if (!certificateNumber.trim()) {
+                                error = true;
+                                return;
+                            }
+                            // Simulate verification for demo
+                            const num = certificateNumber.trim().toUpperCase();
+                            if (num.startsWith('STC-')) {
+                                verified = true;
+                                certData = {
+                                    number: num,
+                                    name: 'Juan Dela Cruz',
+                                    course: 'Basic Training (BT)',
+                                    issued: 'June 20, 2026',
+                                    validUntil: 'June 20, 2031',
+                                    status: 'Valid',
+                                    accreditingBody: 'MARINA'
+                                };
+                            } else {
+                                error = true;
+                            }
+                        " class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1.5">Certificate Number</label>
+                                <input
+                                    type="text"
+                                    x-model="certificateNumber"
+                                    placeholder="e.g., STC-2026-0001"
+                                    class="w-full border border-gray-300 rounded-xl px-4 py-3.5 focus:ring-2 focus:ring-[#0077B6] focus:border-[#0077B6] text-sm font-mono tracking-wide"
+                                >
+                                <p class="text-xs text-gray-400 mt-1.5">Demo: Try entering a number starting with "STC-"</p>
+                            </div>
+                            <button type="submit" class="w-full bg-[#003366] hover:bg-[#002244] text-white font-semibold py-3.5 rounded-xl transition shadow-md flex items-center justify-center gap-2">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                                Verify Certificate
+                            </button>
+                        </form>
+
+                        <div x-show="error" x-cloak class="mt-6 bg-red-50 border border-red-200 rounded-xl p-5">
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-red-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                <div>
+                                    <h4 class="font-semibold text-red-800 text-sm">Certificate Not Found</h4>
+                                    <p class="text-red-600 text-sm mt-1">We could not find a certificate matching that number. Please check the number and try again, or contact us for assistance.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div x-show="verified && certData" x-cloak class="mt-6">
+                            <div class="bg-green-50 border border-green-200 rounded-2xl overflow-hidden">
+                                <div class="bg-green-500 px-6 py-4 flex items-center gap-3">
+                                    <svg class="w-5 h-5 text-white flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                    <span class="text-white font-semibold text-sm">Certificate Verified Successfully</span>
+                                </div>
+                                <div class="p-6 space-y-3 text-sm">
+                                    <div class="flex justify-between py-2 border-b border-green-100">
+                                        <span class="text-gray-500">Certificate Number</span>
+                                        <span class="font-semibold text-gray-800 font-mono" x-text="certData.number"></span>
+                                    </div>
+                                    <div class="flex justify-between py-2 border-b border-green-100">
+                                        <span class="text-gray-500">Holder Name</span>
+                                        <span class="font-semibold text-gray-800" x-text="certData.name"></span>
+                                    </div>
+                                    <div class="flex justify-between py-2 border-b border-green-100">
+                                        <span class="text-gray-500">Course</span>
+                                        <span class="font-semibold text-gray-800" x-text="certData.course"></span>
+                                    </div>
+                                    <div class="flex justify-between py-2 border-b border-green-100">
+                                        <span class="text-gray-500">Date Issued</span>
+                                        <span class="font-semibold text-gray-800" x-text="certData.issued"></span>
+                                    </div>
+                                    <div class="flex justify-between py-2 border-b border-green-100">
+                                        <span class="text-gray-500">Valid Until</span>
+                                        <span class="font-semibold text-gray-800" x-text="certData.validUntil"></span>
+                                    </div>
+                                    <div class="flex justify-between py-2 border-b border-green-100">
+                                        <span class="text-gray-500">Status</span>
+                                        <span class="inline-flex items-center gap-1 text-green-700 font-semibold">
+                                            <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+                                            <span x-text="certData.status"></span>
+                                        </span>
+                                    </div>
+                                    <div class="flex justify-between py-2">
+                                        <span class="text-gray-500">Accrediting Body</span>
+                                        <span class="font-semibold text-gray-800" x-text="certData.accreditingBody"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 p-6 bg-[#F5F7FA] rounded-2xl">
+                        <h3 class="font-bold text-lg text-[#003366] mb-3">About Certificate Verification</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4">This online verification tool allows employers, manning agencies, and maritime authorities to validate the authenticity of certificates issued by SEATECH Maritime Training & Assessment Center.</p>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4">If you encounter issues with the verification process or believe a certificate may be fraudulent, please contact us immediately.</p>
+                        <div class="flex items-center gap-2 text-sm">
+                            <div class="w-8 h-8 bg-[#003366]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <svg class="w-4 h-4 text-[#003366]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <a href="mailto:info@seatechmaritime.com" class="text-[#0077B6] hover:text-[#003366] font-medium">info@seatechmaritime.com</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-[#003366] text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="./assets/logo.webp" alt="SEATECH Legazpi" class="h-12 w-12 rounded-full object-cover bg-white p-1">
+                            <div>
+                                <span class="text-white font-bold text-lg leading-tight block">SEATECH Legazpi</span>
+                                <span class="text-blue-200 text-xs leading-tight block">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol</span>
+                            </div>
+                        </div>
+                        <p class="text-blue-200 text-sm leading-relaxed">Home of Maritime Training and Assessment for Seafarers at the Capital City of Bicol.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-lg mb-4 text-[#D4A017]">Quick Links</h3>
+                        <ul class="space-y-2 text-sm text-blue-200">
+                            <li><a href="courses.html" class="hover:text-white transition">Training Programs</a></li>
+                            <li><a href="calendar.html" class="hover:text-white transition">Schedule</a></li>
+                            <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+                            <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                            <li><a href="verify-certificate.html" class="hover:text-white transition">Verify Certificate</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-lg mb-4 text-[#D4A017]">Contact Info</h3>
+                        <ul class="space-y-2 text-sm text-blue-200">
+                            <li>Legazpi City, Albay, Philippines</li>
+                            <li><a href="tel:+639123456789" class="hover:text-white transition">+63 912 345 6789</a></li>
+                            <li><a href="mailto:info@seatechmaritime.com" class="hover:text-white transition">info@seatechmaritime.com</a></li>
+                            <li class="pt-2">
+                                <span class="text-white font-medium">Office Hours:</span><br>
+                                Mon - Fri: 8:00 AM - 5:00 PM<br>
+                                Saturday: 8:00 AM - 12:00 PM<br>
+                                Sunday: Closed
+                            </li>
+                        </ul>
+                        <div class="flex items-center gap-3 mt-4">
+                            <a href="#" target="_blank" rel="noopener" class="text-blue-200 hover:text-white transition">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="#" target="_blank" rel="noopener" class="text-blue-200 hover:text-white transition">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-t border-blue-800 mt-8 pt-8 text-center text-sm text-blue-300">
+                    &copy; 2026 SEATECH Maritime Training & Assessment Center. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+    </div>
+    <!-- GitHub Pages: register the offline service worker -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+                navigator.serviceWorker.register('./sw.js').catch(function () {});
+            });
+        }
+    </script>
+</body>
+</html>
